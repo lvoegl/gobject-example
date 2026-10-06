@@ -1,0 +1,20 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_size = 8
+indent_style = space
+insert_final_newline = true
+max_line_length = 100
+tab_width = 8
+trim_trailing_whitespace = true
+
+[*.{c,h}]
+indent_style = tab
+
+[*.json]
+indent_size = 2
+
+[meson{.build,.options,_options.txt}]
+indent_size = 2

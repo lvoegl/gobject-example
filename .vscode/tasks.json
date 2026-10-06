@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "shell",
+      "label": "setup",
+      "command": "/usr/bin/meson",
+      "args": [
+        "setup",
+        "builddir",
+        "-Dbuildtype=debug",
+        "-Dwrap_mode=forcefallback"
+      ]
+    },
+    {
+      "type": "shell",
+      "label": "compile",
+      "command": "/usr/bin/meson",
+      "args": [
+        "compile",
+        "-C",
+        "builddir"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "dependsOn": [
+        "setup"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "eclipse-cdt.cdt-gdb-vscode",
+    "editorconfig.editorconfig",
+    "llvm-vs-code-extensions.vscode-clangd",
+    "mesonbuild.mesonbuild"
+  ]
+}

@@ -1,0 +1,3 @@
+{
+  "mesonbuild.mesonlsp.others.ignoreDiagnosticsFromSubprojects": true
+}

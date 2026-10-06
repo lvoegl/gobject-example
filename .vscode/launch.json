@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "gdb (glib-example)",
+      "cwd": "${workspaceFolder}",
+      "type": "gdb",
+      "request": "launch",
+      "target": "${workspaceFolder}/builddir/glib-example",
+      "program": "${workspaceFolder}/builddir/glib-example",
+      "preLaunchTask": "${defaultBuildTask}",
+      "valuesFormatting": "prettyPrinters",
+      "env": {
+        "G_MESSAGES_DEBUG": "all"
+      }
+    }
+  ]
+}
