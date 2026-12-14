@@ -6,11 +6,9 @@
       "cwd": "${workspaceFolder}",
       "type": "gdb",
       "request": "launch",
-      "target": "${workspaceFolder}/builddir/glib-example",
       "program": "${workspaceFolder}/builddir/glib-example",
       "preLaunchTask": "${defaultBuildTask}",
-      "valuesFormatting": "prettyPrinters",
-      "env": {
+      "environment": {
         "G_MESSAGES_DEBUG": "all"
       }
     }
