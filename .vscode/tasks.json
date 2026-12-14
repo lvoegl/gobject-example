@@ -9,7 +9,7 @@
         "setup",
         "builddir",
         "-Dbuildtype=debug",
-        "-Dwrap_mode=forcefallback"
+        "--force-fallback-for=glib"
       ]
     },
     {
